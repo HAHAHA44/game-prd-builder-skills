@@ -1,0 +1,18 @@
+{
+  "skill_name": "game-prd-builder",
+  "red_baseline": [
+    {
+      "failure": "Generic PRD workflows overfit to software products and miss game-feel, build identity, run structure, and balance constraints.",
+      "evidence": "Online PRD skills found were strong on generic structure but not specialized for systemic game design."
+    },
+    {
+      "failure": "Game ideas are often documented as loose concepts instead of codeable systems with triggers, states, loops, and constraints.",
+      "evidence": "The user explicitly required implementable mechanics and anti-empty-concept behavior."
+    },
+    {
+      "failure": "Design docs frequently omit expansion hooks, risk controls, and MVP boundaries, making future content generation unstable.",
+      "evidence": "This project needs event, meta, hero, ascension, and board-rule extensions without changing the immutable core loop."
+    }
+  ],
+  "testing_note": "Subagent forward-testing was not run in this session because explicit delegation permission was not requested by the user."
+}

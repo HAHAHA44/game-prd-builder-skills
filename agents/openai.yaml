@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game PRD Builder"
+  short_description: "Draft game-specific PRDs for systemic, expandable designs."
+  default_prompt: "Use $game-prd-builder to turn this game concept into a full PRD with systems, MVP scope, and risk controls."
